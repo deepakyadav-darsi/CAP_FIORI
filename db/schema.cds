@@ -22,3 +22,15 @@ entity Mitigations : managed {
     risks : Association to many Risks
             on risks.miti = $self;
 }
+
+entity Priority {
+  key code : String(5);
+  descr    : String;
+}
+
+entity Prioritytext {
+  key locale : String(5);
+  key code   : String(5);
+  name       : String;
+  descr      : String;
+}
